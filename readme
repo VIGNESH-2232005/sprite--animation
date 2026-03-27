@@ -1,0 +1,144 @@
+ Sprite Animation Project
+
+This project is an interactive 2D sprite animation using HTML, CSS, and JavaScript.
+
+The character has 3 animations:
+- Sing
+-  Dance
+-  Wave
+
+Users can switch animations using buttons.
+
+---
+
+ Project Structure
+
+Make sure your folder looks like this:
+
+
+project-folder/
+│
+├── index.html
+├── style.css
+├── script.js
+├── align_tight.py (optional - for alignment)
+│
+├── samurai_sing.png
+├── samurai_dance.png
+├── samurai_wave.png
+
+
+---Step 1: Open Project
+
+Open the folder in:
+- VS Code (Recommended)
+
+---
+
+ Step 2: Run the Project
+
+ Method 1 (Best - Live Server)
+1. Install **Live Server Extension** in VS Code
+2. Right-click `index.html`
+3. Click **"Open with Live Server"**
+
+---
+
+Method 2 (Simple)
+1. Double click `index.html`
+2. Opens in browser
+
+---
+  Step 3: Use Controls
+
+You will see 3 buttons:
+
+- **Sing** → plays singing animation 
+- **Dance** → plays dance animation 
+- **Wave** → plays waving animation 
+
+✔ Only one animation runs at a time  
+✔ Click any button to switch animation  
+
+---
+
+ How It Works
+
+ HTML
+- Canvas is used to render animation  
+- Buttons trigger animation states  
+See: :contentReference[oaicite:0]{index=0}  
+
+---
+
+JavaScript
+- Loads sprite sheets
+- Splits frames (3x3 grid)
+- Animates using `requestAnimationFrame`
+- Handles button clicks and state switching  
+
+ See: :contentReference[oaicite:1]{index=1}  
+
+---
+
+ CSS
+- Styles buttons and layout
+- Adds modern UI look  
+
+ See: :contentReference[oaicite:2]{index=2}  
+
+---
+
+ Optional (Frame Alignment Fix)
+
+If animation looks jerky:
+
+Run this Python script:
+
+ See: :contentReference[oaicite:3]{index=3}  
+
+### Steps:
+1. Install dependencies:
+
+pip install opencv-python pillow numpy
+
+
+2. Run:
+
+python align_tight.py
+
+
+✔ This aligns all frames properly (feet alignment fix)
+
+---
+
+ Features
+
+- Smooth animation (125ms per frame)
+- Background removed automatically
+- Button-based animation switching
+- Fade transition between animations
+- Responsive canvas
+
+---
+
+ Troubleshooting
+
+ Animation shaking?
+→ Use `align_tight.py`
+
+ Images not loading?
+→ Check file names:
+- samurai_sing.png
+- samurai_dance.png
+- samurai_wave.png
+
+ Buttons not working?
+→ Make sure `script.js` is linked correctly
+
+---
+
+ Final Output
+
+- Interactive character animation
+- Clean UI with controls.
